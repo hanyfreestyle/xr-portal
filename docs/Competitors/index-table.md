@@ -17,13 +17,13 @@
   <tr><td><a href="Reviews/devar.md">DEVAR</a></td><td>كتب وقصص AR للأطفال ومنصة تأليف WebAR</td><td><a href="Reviews/devar.md">دراسة بحثية — اختبار التطبيقات والشراء معلّق</a></td></tr>
   <tr><td><a href="Reviews/merge-edu.md">Merge EDU</a></td><td>تعليم علوم 3D/AR ومنصة إنشاء وتراخيص مدارس</td><td><a href="Reviews/merge-edu.md">دراسة بحثية — اختبار التطبيق والشراء معلّق</a></td></tr>
   <tr><td><a href="Reviews/arloopa.md">ARLOOPA</a></td><td>منصة تأليف ونشر AR بدون كود وتطبيق استهلاكي وخدمات XR</td><td><a href="Reviews/arloopa.md">دراسة بحثية — اختبار المنصة والتطبيق والشراء معلّق</a></td></tr>
+  <tr><td><a href="Reviews/assemblr-edu.md">Assemblr EDU</a></td><td>منصة تأليف 3D/AR وبرمجة بصرية وإدارة فصول</td><td><a href="Reviews/assemblr-edu.md">دراسة بحثية — اختبار التطبيق والأسعار النهائية معلّق</a></td></tr>
 </table>
 
 ## روابط للمراجعة
 
 <table dir="rtl">
   <tr><th>الاسم</th><th>الرابط</th><th>نبذة</th><th>النوع</th></tr>
-  <tr><td>Assemblr EDU</td><td><a href="https://edu.assemblrworld.com/">زيارة الموقع</a></td><td>أدوات لإنشاء محتوى وتجارب تعليمية ثلاثية الأبعاد والواقع المعزز.</td><td>منصة إنشاء محتوى تعليمي</td></tr>
 </table>
 
 ## آلية العمل
