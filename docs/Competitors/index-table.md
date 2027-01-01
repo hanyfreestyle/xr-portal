@@ -13,13 +13,13 @@
   <tr><td><a href="Reviews/livit-studio.md">Livit Studio</a></td><td>منصة إنشاء XR وبرمجة وروبوتات تعليمية</td><td><a href="Reviews/livit-studio.md">دراسة بحثية — التسعير وتجربة البرنامج معلّقان</a></td></tr>
   <tr><td><a href="Reviews/warrd.md">Warrd</a></td><td>ألعاب تعليمية ورقمنة مناهج وتطوير مخصص</td><td><a href="Reviews/warrd.md">دراسة بحثية — الأسعار وتجربة المنتجات معلّقة</a></td></tr>
   <tr><td><a href="Reviews/octagon-studio.md">Octagon Studio</a></td><td>بطاقات وكتب AR وبيع مادي وتراخيص XR</td><td><a href="Reviews/octagon-studio.md">دراسة بحثية — اختبار التطبيق والشراء معلّق</a></td></tr>
+  <tr><td><a href="Reviews/quivervision.md">QuiverVision</a></td><td>تلوين AR واشتراكات أسر ومدارس ومشتريات منفصلة</td><td><a href="Reviews/quivervision.md">دراسة بحثية — اختبار التطبيق والشراء معلّق</a></td></tr>
 </table>
 
 ## روابط للمراجعة
 
 <table dir="rtl">
   <tr><th>الاسم</th><th>الرابط</th><th>نبذة</th><th>النوع</th></tr>
-  <tr><td>QuiverVision</td><td><a href="https://quivervision.com/">زيارة الموقع</a></td><td>صفحات تلوين تتحول إلى تجارب تفاعلية بالواقع المعزز.</td><td>تلوين وإبداع وAR</td></tr>
   <tr><td>DEVAR</td><td><a href="https://devar.org/">زيارة الموقع</a></td><td>كتب وقصص وشخصيات تفاعلية بالواقع المعزز.</td><td>قصص وكتب تفاعلية</td></tr>
   <tr><td>Merge EDU</td><td><a href="https://mergeedu.com/">زيارة الموقع</a></td><td>تجارب ثلاثية الأبعاد لتعلم العلوم والموضوعات التعليمية.</td><td>تعليم و3D</td></tr>
   <tr><td>ARLOOPA</td><td><a href="https://arloopa.com/">زيارة الموقع</a></td><td>تجارب واقع معزز ومجسمات تفاعلية متنوعة.</td><td>ترفيه وتجارب AR</td></tr>
