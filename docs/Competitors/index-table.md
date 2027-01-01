@@ -10,13 +10,13 @@
   <tr><td><a href="Reviews/magic-letters.md">Magic Letters — Epic Systems</a></td><td>بطاقات تعليمية وAR وألعاب أطفال</td><td><a href="Reviews/magic-letters.md">دراسة بحثية — اختبار التطبيق والشراء معلّق</a></td></tr>
   <tr><td><a href="Reviews/plkids-pl4d.md">PLKIDS — PL4D</a></td><td>تعليم وألعاب وAR/VR/MR وباقات مادية</td><td><a href="Reviews/plkids-pl4d.md">دراسة بحثية — اختبار المنتجات والشراء معلّق</a></td></tr>
   <tr><td><a href="Reviews/octar-education.md">OCTAR Education</a></td><td>تعليم وAR ومنظومة مدرسة ومنزل</td><td><a href="Reviews/octar-education.md">دراسة بحثية — الأسعار وتجربة التطبيق معلّقة</a></td></tr>
+  <tr><td><a href="Reviews/livit-studio.md">Livit Studio</a></td><td>منصة إنشاء XR وبرمجة وروبوتات تعليمية</td><td><a href="Reviews/livit-studio.md">دراسة بحثية — التسعير وتجربة البرنامج معلّقان</a></td></tr>
 </table>
 
 ## روابط للمراجعة
 
 <table dir="rtl">
   <tr><th>الاسم</th><th>الرابط</th><th>نبذة</th><th>النوع</th></tr>
-  <tr><td>Livit Studio</td><td><a href="https://livitstudio.io/">زيارة الموقع</a></td><td>تجارب تعليمية تستخدم تقنيات XR والواقع الافتراضي.</td><td>تعليم وXR</td></tr>
   <tr><td>Warrd</td><td><a href="https://warrd.co/">زيارة الموقع</a></td><td>محتوى تعليمي تفاعلي وألعاب تعليمية.</td><td>تعليم تفاعلي</td></tr>
   <tr><td>Octagon Studio</td><td><a href="https://octagon.studio/">زيارة الموقع</a></td><td>بطاقات تعليمية وتجارب واقع معزز ومنتجات 4D.</td><td>تعليم وAR</td></tr>
   <tr><td>QuiverVision</td><td><a href="https://quivervision.com/">زيارة الموقع</a></td><td>صفحات تلوين تتحول إلى تجارب تفاعلية بالواقع المعزز.</td><td>تلوين وإبداع وAR</td></tr>
