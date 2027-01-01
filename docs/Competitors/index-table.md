@@ -7,13 +7,13 @@
 <table dir="rtl">
   <tr><th>الاسم</th><th>النوع</th><th>ملف الدراسة</th></tr>
   <tr><td><a href="Reviews/gmind.md">GMind</a></td><td>تعليم وألعاب تفاعلية وAR/VR</td><td><a href="Reviews/gmind.md">دراسة أولية — يلزم اختبار التطبيق والأسعار</a></td></tr>
+  <tr><td><a href="Reviews/magic-letters.md">Magic Letters — Epic Systems</a></td><td>بطاقات تعليمية وAR وألعاب أطفال</td><td><a href="Reviews/magic-letters.md">دراسة بحثية — اختبار التطبيق والشراء معلّق</a></td></tr>
 </table>
 
 ## روابط للمراجعة
 
 <table dir="rtl">
   <tr><th>الاسم</th><th>الرابط</th><th>نبذة</th><th>النوع</th></tr>
-  <tr><td>Magic Letters — Epic Systems</td><td><a href="https://magic-letters.com/index-en.html">زيارة الموقع</a></td><td>بطاقات حيوانات وتجارب تعليمية بالواقع المعزز.</td><td>بطاقات تعليمية وAR</td></tr>
   <tr><td>PLKIDS — PL4D</td><td><a href="https://www.pl4d.com/">زيارة الموقع</a></td><td>بطاقات وأنشطة تلوين وتجارب واقع معزز للأطفال.</td><td>تعليم وتلوين وAR</td></tr>
   <tr><td>OCTAR Education</td><td><a href="https://octargo.com/en">زيارة الموقع</a></td><td>أنشطة تعليمية وتلوين تفاعلي بالواقع المعزز.</td><td>تعليم وAR</td></tr>
   <tr><td>Livit Studio</td><td><a href="https://livitstudio.io/">زيارة الموقع</a></td><td>تجارب تعليمية تستخدم تقنيات XR والواقع الافتراضي.</td><td>تعليم وXR</td></tr>
