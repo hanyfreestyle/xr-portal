@@ -15,13 +15,13 @@
   <tr><td><a href="Reviews/octagon-studio.md">Octagon Studio</a></td><td>بطاقات وكتب AR وبيع مادي وتراخيص XR</td><td><a href="Reviews/octagon-studio.md">دراسة بحثية — اختبار التطبيق والشراء معلّق</a></td></tr>
   <tr><td><a href="Reviews/quivervision.md">QuiverVision</a></td><td>تلوين AR واشتراكات أسر ومدارس ومشتريات منفصلة</td><td><a href="Reviews/quivervision.md">دراسة بحثية — اختبار التطبيق والشراء معلّق</a></td></tr>
   <tr><td><a href="Reviews/devar.md">DEVAR</a></td><td>كتب وقصص AR للأطفال ومنصة تأليف WebAR</td><td><a href="Reviews/devar.md">دراسة بحثية — اختبار التطبيقات والشراء معلّق</a></td></tr>
+  <tr><td><a href="Reviews/merge-edu.md">Merge EDU</a></td><td>تعليم علوم 3D/AR ومنصة إنشاء وتراخيص مدارس</td><td><a href="Reviews/merge-edu.md">دراسة بحثية — اختبار التطبيق والشراء معلّق</a></td></tr>
 </table>
 
 ## روابط للمراجعة
 
 <table dir="rtl">
   <tr><th>الاسم</th><th>الرابط</th><th>نبذة</th><th>النوع</th></tr>
-  <tr><td>Merge EDU</td><td><a href="https://mergeedu.com/">زيارة الموقع</a></td><td>تجارب ثلاثية الأبعاد لتعلم العلوم والموضوعات التعليمية.</td><td>تعليم و3D</td></tr>
   <tr><td>ARLOOPA</td><td><a href="https://arloopa.com/">زيارة الموقع</a></td><td>تجارب واقع معزز ومجسمات تفاعلية متنوعة.</td><td>ترفيه وتجارب AR</td></tr>
   <tr><td>Assemblr EDU</td><td><a href="https://edu.assemblrworld.com/">زيارة الموقع</a></td><td>أدوات لإنشاء محتوى وتجارب تعليمية ثلاثية الأبعاد والواقع المعزز.</td><td>منصة إنشاء محتوى تعليمي</td></tr>
 </table>
